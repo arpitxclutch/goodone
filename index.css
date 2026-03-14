@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-terminal-bg:     #0a0a0b;
+  --color-terminal-panel:  #121214;
+  --color-terminal-border: #1f1f23;
+  --color-terminal-text:   #e1e1e6;
+  --color-terminal-muted:  #8d8d99;
+  --color-terminal-green:  #00ff41;
+  --color-terminal-amber:  #ffb86c;
+  --color-terminal-red:    #ff5555;
+  --color-terminal-blue:   #8be9fd;
+  --color-terminal-header: #19191b;
+  --color-terminal-accent: #bd93f9;
+}
+
+@layer base {
+  body {
+    @apply bg-terminal-bg text-terminal-text font-sans overflow-hidden h-screen antialiased;
+  }
+}
+
+@layer components {
+  .terminal-panel {
+    @apply bg-terminal-panel border border-terminal-border rounded-none shadow-none overflow-hidden transition-all;
+  }
+
+  .terminal-header {
+    @apply bg-terminal-header px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest border-b border-terminal-border flex justify-between items-center text-terminal-muted;
+  }
+
+  .terminal-input {
+    @apply bg-terminal-bg border border-terminal-border text-terminal-text px-3 py-1 text-[11px] rounded-none focus:outline-none focus:border-terminal-accent w-full transition-all font-mono;
+  }
+
+  .terminal-btn {
+    @apply px-3 py-1 text-[10px] font-bold uppercase tracking-widest rounded-none border border-terminal-border bg-terminal-header hover:bg-terminal-border active:bg-terminal-accent/20 transition-all text-terminal-text cursor-pointer;
+  }
+
+  .glass-header {
+    @apply bg-terminal-bg/90 backdrop-blur-md border-b border-terminal-border sticky top-0 z-30;
+  }
+
+  .scanline {
+    width: 100%;
+    height: 100px;
+    z-index: 100;
+    background: linear-gradient(
+      0deg,
+      rgba(0,0,0,0) 0%,
+      rgba(255,255,255,0.02) 50%,
+      rgba(0,0,0,0) 100%
+    );
+    opacity: 0.1;
+    position: absolute;
+    bottom: 100%;
+    animation: scanline 10s linear infinite;
+    pointer-events: none;
+  }
+}
+
+@keyframes scanline {
+  0%   { bottom: 100%; }
+  100% { bottom: -100px; }
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { @apply bg-terminal-bg; }
+::-webkit-scrollbar-thumb { @apply bg-terminal-border rounded-none; }
+::-webkit-scrollbar-thumb:hover { @apply bg-terminal-muted; }
+
+/* ─── Range input ───────────────────────────────────────────────────────────── */
+input[type="range"] {
+  accent-color: var(--color-terminal-accent);
+}

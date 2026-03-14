@@ -1,0 +1,362 @@
+{
+  "sources": [
+    { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/" },
+    { "name": "Bloomberg",     "url": "https://www.bloomberg.com/markets" },
+    { "name": "Reuters",       "url": "https://www.reuters.com/business" },
+    { "name": "NSE India",     "url": "https://www.nseindia.com/get-quotes/equity?symbol=" },
+    { "name": "SEC EDGAR",     "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+  ],
+  "companies": [
+    {
+      "id": "apollo",
+      "name": "Apollo Tyres",
+      "person": "Anirudh Agarwal",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "APOLLOTYRE.NS",
+      "industry": "Auto Components",
+      "lifecycle": "Mature",
+      "overview": "Apollo Tyres is a leading global tyre manufacturer with a presence in over 100 countries. Strong brand equity and expanding EV-tyre segment provide durable growth levers.",
+      "tam": "₹1.5T (Indian Tyre Market)",
+      "competitiveAdvantages": ["Strong brand equity", "Extensive distribution network", "R&D focus on EV tyres"],
+      "strategicPositioning": "Premium Value Player",
+      "currentPrice": 512.45,
+      "changePercent": 1.25,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 245000, "ebit": 32000, "netIncome": 11000, "capex": 8000 },
+          { "year": 2024, "revenue": 268000, "ebit": 38000, "netIncome": 14000, "capex": 9000 },
+          { "year": 2025, "revenue": 292000, "ebit": 42000, "netIncome": 17000, "capex": 10000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 320000, "ebit": 48000, "netIncome": 21000, "growth": 0.09, "margin": 0.15 },
+          { "year": 2027, "revenue": 350000, "ebit": 54000, "netIncome": 25000, "growth": 0.09, "margin": 0.15 }
+        ]
+      }
+    },
+    {
+      "id": "mrf",
+      "name": "MRF",
+      "person": "Shrisai Hari",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "MRF.NS",
+      "industry": "Auto Components",
+      "lifecycle": "Mature",
+      "overview": "MRF is India's largest tyre manufacturer and one of the largest in the world. Unmatched brand recognition and premium pricing power.",
+      "tam": "₹1.5T (Indian Tyre Market)",
+      "competitiveAdvantages": ["Market leadership", "Technological superiority", "Brand loyalty"],
+      "strategicPositioning": "Premium Market Leader",
+      "currentPrice": 132450.00,
+      "changePercent": -0.45,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 230000, "ebit": 28000, "netIncome": 15000, "capex": 12000 },
+          { "year": 2024, "revenue": 250000, "ebit": 32000, "netIncome": 18000, "capex": 13000 },
+          { "year": 2025, "revenue": 275000, "ebit": 36000, "netIncome": 21000, "capex": 14000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 300000, "ebit": 42000, "netIncome": 25000, "growth": 0.09, "margin": 0.14 },
+          { "year": 2027, "revenue": 330000, "ebit": 48000, "netIncome": 30000, "growth": 0.10, "margin": 0.14 }
+        ]
+      }
+    },
+    {
+      "id": "jk-tyres",
+      "name": "JK Tyres",
+      "person": "Swayam Panigrahi",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "JKTYRE.NS",
+      "industry": "Auto Components",
+      "lifecycle": "Mature",
+      "overview": "JK Tyre is a leading tyre manufacturer in India and among the top 25 manufacturers in the world. Pioneer of radial tyre technology in India.",
+      "tam": "₹1.5T (Indian Tyre Market)",
+      "competitiveAdvantages": ["Radial tyre pioneer", "Strong dealer network", "Multi-brand strategy"],
+      "strategicPositioning": "Mass Market Player",
+      "currentPrice": 428.15,
+      "changePercent": -1.12,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 145000, "ebit": 12000, "netIncome": 4000, "capex": 5000 },
+          { "year": 2024, "revenue": 158000, "ebit": 14000, "netIncome": 5500, "capex": 5500 },
+          { "year": 2025, "revenue": 172000, "ebit": 16000, "netIncome": 7000, "capex": 6000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 190000, "ebit": 19000, "netIncome": 9000, "growth": 0.10, "margin": 0.10 },
+          { "year": 2027, "revenue": 210000, "ebit": 22000, "netIncome": 11000, "growth": 0.10, "margin": 0.10 }
+        ]
+      }
+    },
+    {
+      "id": "ceat",
+      "name": "CEAT",
+      "person": "Harshini Venkat",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "CEATTLTD.NS",
+      "industry": "Auto Components",
+      "lifecycle": "Mature",
+      "overview": "CEAT is one of India's leading tyre manufacturers with strong 2-wheeler segment dominance and growing digital supply chain capabilities.",
+      "tam": "₹1.5T (Indian Tyre Market)",
+      "competitiveAdvantages": ["Strong 2-wheeler presence", "Brand visibility", "Digital supply chain"],
+      "strategicPositioning": "Lifestyle Brand Player",
+      "currentPrice": 2485.60,
+      "changePercent": 0.85,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 112000, "ebit": 9000, "netIncome": 3000, "capex": 4000 },
+          { "year": 2024, "revenue": 125000, "ebit": 11000, "netIncome": 4500, "capex": 4500 },
+          { "year": 2025, "revenue": 138000, "ebit": 13000, "netIncome": 6000, "capex": 5000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 155000, "ebit": 16000, "netIncome": 8000, "growth": 0.12, "margin": 0.10 },
+          { "year": 2027, "revenue": 172000, "ebit": 19000, "netIncome": 10000, "growth": 0.11, "margin": 0.11 }
+        ]
+      }
+    },
+    {
+      "id": "warner-bros",
+      "name": "Warner Bros. Discovery",
+      "person": "Dhairya Vanker",
+      "region": "US",
+      "currency": "USD",
+      "ticker": "WBD",
+      "industry": "Entertainment",
+      "lifecycle": "Mature",
+      "overview": "Warner Bros. Discovery is a leading global media and entertainment company with an unmatched IP portfolio including DC, HBO, CNN and Warner Bros. film studio.",
+      "tam": "$500B (Global Media)",
+      "competitiveAdvantages": ["IP Portfolio (DC, HBO)", "Direct-to-Consumer scale", "Global distribution"],
+      "strategicPositioning": "Content Powerhouse",
+      "currentPrice": 8.42,
+      "changePercent": -2.15,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 41300, "ebit": 5000, "netIncome": -3100, "capex": 1200 },
+          { "year": 2024, "revenue": 43500, "ebit": 6500, "netIncome": -1200, "capex": 1100 },
+          { "year": 2025, "revenue": 45000, "ebit": 7800, "netIncome": 500,   "capex": 1000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 48000, "ebit": 9000,  "netIncome": 2500, "growth": 0.06, "margin": 0.18 },
+          { "year": 2027, "revenue": 51000, "ebit": 10500, "netIncome": 4000, "growth": 0.06, "margin": 0.20 }
+        ]
+      }
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "person": "Ryan Kidangan",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "HDFCBANK.NS",
+      "industry": "Banking",
+      "lifecycle": "Mature",
+      "overview": "HDFC Bank is India's largest private sector bank by assets and the world's tenth largest bank by market capitalisation. Unmatched CASA ratio and digital penetration.",
+      "tam": "₹200T (Indian Banking)",
+      "competitiveAdvantages": ["Low cost of funds", "Digital leadership", "Strong risk management"],
+      "strategicPositioning": "Financial Supermarket",
+      "currentPrice": 1724.30,
+      "changePercent": 0.35,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 1920000, "ebit": 600000, "netIncome": 440000, "capex": 50000 },
+          { "year": 2024, "revenue": 2150000, "ebit": 680000, "netIncome": 500000, "capex": 55000 },
+          { "year": 2025, "revenue": 2500000, "ebit": 760000, "netIncome": 600000, "capex": 60000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 2800000, "ebit": 850000,  "netIncome": 680000, "growth": 0.12, "margin": 0.30 },
+          { "year": 2027, "revenue": 3150000, "ebit": 960000,  "netIncome": 760000, "growth": 0.13, "margin": 0.30 }
+        ]
+      }
+    },
+    {
+      "id": "icici",
+      "name": "ICICI Bank",
+      "person": "Himangshi Bose",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "ICICIBANK.NS",
+      "industry": "Banking",
+      "lifecycle": "Mature",
+      "overview": "ICICI Bank is India's second largest private sector bank. Known for its retail-first transformation and the iMobile Pay super-app ecosystem.",
+      "tam": "₹200T (Indian Banking)",
+      "competitiveAdvantages": ["Technology-first culture", "Strong retail franchise", "Diversified revenue"],
+      "strategicPositioning": "Digital Challenger Bank",
+      "currentPrice": 1285.40,
+      "changePercent": 0.72,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 1350000, "ebit": 420000, "netIncome": 310000, "capex": 40000 },
+          { "year": 2024, "revenue": 1580000, "ebit": 510000, "netIncome": 400000, "capex": 45000 },
+          { "year": 2025, "revenue": 1820000, "ebit": 610000, "netIncome": 490000, "capex": 48000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 2100000, "ebit": 720000, "netIncome": 580000, "growth": 0.15, "margin": 0.28 },
+          { "year": 2027, "revenue": 2430000, "ebit": 840000, "netIncome": 680000, "growth": 0.15, "margin": 0.28 }
+        ]
+      }
+    },
+    {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "person": "Ashi Beniwal",
+      "region": "US",
+      "currency": "USD",
+      "ticker": "CRWD",
+      "industry": "Software",
+      "lifecycle": "Growth",
+      "overview": "CrowdStrike is a leader in cloud-delivered protection of endpoints, cloud workloads, identity and data. The Falcon platform is the definitive AI-native cybersecurity platform.",
+      "tam": "$100B (Cybersecurity)",
+      "competitiveAdvantages": ["Falcon platform network effects", "AI-driven threat detection", "Cloud-native architecture"],
+      "strategicPositioning": "Cybersecurity Innovator",
+      "currentPrice": 318.15,
+      "changePercent": 1.82,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 2240, "ebit": -100, "netIncome": -180, "capex": 100 },
+          { "year": 2024, "revenue": 3050, "ebit": 200,  "netIncome": 150,  "capex": 120 },
+          { "year": 2025, "revenue": 4000, "ebit": 600,  "netIncome": 500,  "capex": 150 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 5400, "ebit": 1000, "netIncome": 900,  "growth": 0.35, "margin": 0.18 },
+          { "year": 2027, "revenue": 7200, "ebit": 1500, "netIncome": 1400, "growth": 0.33, "margin": 0.21 }
+        ]
+      }
+    },
+    {
+      "id": "aditya-birla-amc",
+      "name": "Aditya Birla Sunlife AMC",
+      "person": "Pallewar Pranav",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "ABSLAMC.NS",
+      "industry": "Financial Services",
+      "lifecycle": "Mature",
+      "overview": "Aditya Birla Sun Life AMC is one of the leading asset management companies in India backed by the Aditya Birla Group and Sun Life Financial.",
+      "tam": "₹50T (Indian Mutual Fund AUM)",
+      "competitiveAdvantages": ["Strong brand backing", "Wide distribution network", "Diverse product suite"],
+      "strategicPositioning": "Asset Management Leader",
+      "currentPrice": 492.35,
+      "changePercent": 0.82,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 1226, "ebit": 785,  "netIncome": 596, "capex": 25 },
+          { "year": 2024, "revenue": 1342, "ebit": 892,  "netIncome": 680, "capex": 28 },
+          { "year": 2025, "revenue": 1480, "ebit": 1020, "netIncome": 775, "capex": 30 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 1640, "ebit": 1150, "netIncome": 880,  "growth": 0.11, "margin": 0.70 },
+          { "year": 2027, "revenue": 1820, "ebit": 1320, "netIncome": 1020, "growth": 0.11, "margin": 0.72 }
+        ]
+      }
+    },
+    {
+      "id": "hdfc-amc",
+      "name": "HDFC AMC",
+      "person": "Rittika Saraswat",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "HDFCAMC.NS",
+      "industry": "Financial Services",
+      "lifecycle": "Mature",
+      "overview": "HDFC Asset Management Company is one of the largest and most profitable AMCs in India, with a dominant SIP book and industry-leading operating margins.",
+      "tam": "₹50T (Indian Mutual Fund AUM)",
+      "competitiveAdvantages": ["HDFC brand trust", "Strong SIP book", "Operational efficiency"],
+      "strategicPositioning": "Premium AMC Player",
+      "currentPrice": 3842.15,
+      "changePercent": 1.38,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 21668, "ebit": 16000, "netIncome": 14239, "capex": 300 },
+          { "year": 2024, "revenue": 25000, "ebit": 19000, "netIncome": 17000, "capex": 350 },
+          { "year": 2025, "revenue": 29000, "ebit": 23000, "netIncome": 21000, "capex": 400 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 34000, "ebit": 28000, "netIncome": 25000, "growth": 0.17, "margin": 0.82 },
+          { "year": 2027, "revenue": 40000, "ebit": 34000, "netIncome": 30000, "growth": 0.17, "margin": 0.85 }
+        ]
+      }
+    },
+    {
+      "id": "nippon-amc",
+      "name": "Nippon Life India AMC",
+      "person": "Sam Phillips",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "NAM-INDIA.NS",
+      "industry": "Financial Services",
+      "lifecycle": "Mature",
+      "overview": "Nippon Life India Asset Management is one of the largest AMCs in India with a strong retail focus and global parentage from Nippon Life Insurance, Japan.",
+      "tam": "₹50T (Indian Mutual Fund AUM)",
+      "competitiveAdvantages": ["Global parentage", "Retail focus", "Strong performance track record"],
+      "strategicPositioning": "Retail-Focused AMC",
+      "currentPrice": 524.10,
+      "changePercent": 1.15,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 1356, "ebit": 924,  "netIncome": 718,  "capex": 32 },
+          { "year": 2024, "revenue": 1538, "ebit": 1085, "netIncome": 842,  "capex": 35 },
+          { "year": 2025, "revenue": 1792, "ebit": 1320, "netIncome": 1050, "capex": 38 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 2050, "ebit": 1580, "netIncome": 1240, "growth": 0.14, "margin": 0.77 },
+          { "year": 2027, "revenue": 2380, "ebit": 1890, "netIncome": 1480, "growth": 0.16, "margin": 0.79 }
+        ]
+      }
+    },
+    {
+      "id": "uti-amc",
+      "name": "UTI AMC",
+      "person": "Abhinav Singh",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "UTIAMC.NS",
+      "industry": "Financial Services",
+      "lifecycle": "Mature",
+      "overview": "UTI Asset Management Company is one of the oldest and largest AMCs in India, with a strong institutional reach and significant presence in B30 cities.",
+      "tam": "₹50T (Indian Mutual Fund AUM)",
+      "competitiveAdvantages": ["Legacy brand", "Institutional reach", "Strong presence in B30 cities"],
+      "strategicPositioning": "Institutional & Retail AMC",
+      "currentPrice": 948.75,
+      "changePercent": 0.42,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 1185, "ebit": 582, "netIncome": 438, "capex": 18 },
+          { "year": 2024, "revenue": 1324, "ebit": 742, "netIncome": 565, "capex": 20 },
+          { "year": 2025, "revenue": 1512, "ebit": 928, "netIncome": 724, "capex": 22 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 1720, "ebit": 1080, "netIncome": 840,  "growth": 0.14, "margin": 0.63 },
+          { "year": 2027, "revenue": 1980, "ebit": 1280, "netIncome": 1010, "growth": 0.15, "margin": 0.65 }
+        ]
+      }
+    },
+    {
+      "id": "shree-cement",
+      "name": "Shree Cements Ltd",
+      "person": "Anjor Singh",
+      "region": "India",
+      "currency": "INR",
+      "ticker": "SHREECEM.NS",
+      "industry": "Materials",
+      "lifecycle": "Mature",
+      "overview": "Shree Cement is one of India's premier cement makers and among the lowest-cost producers globally. Exceptional energy efficiency and North India dominance.",
+      "tam": "₹2.5T (Indian Cement Market)",
+      "competitiveAdvantages": ["Cost leadership", "Energy efficiency", "Strong presence in North India"],
+      "strategicPositioning": "Efficiency Leader",
+      "currentPrice": 25642.80,
+      "changePercent": -0.21,
+      "financials": {
+        "historical": [
+          { "year": 2023, "revenue": 168000, "ebit": 25000, "netIncome": 13000, "capex": 30000 },
+          { "year": 2024, "revenue": 190000, "ebit": 32000, "netIncome": 21000, "capex": 35000 },
+          { "year": 2025, "revenue": 215000, "ebit": 38000, "netIncome": 26000, "capex": 40000 }
+        ],
+        "projections": [
+          { "year": 2026, "revenue": 245000, "ebit": 45000, "netIncome": 32000, "growth": 0.14, "margin": 0.18 },
+          { "year": 2027, "revenue": 280000, "ebit": 54000, "netIncome": 39000, "growth": 0.14, "margin": 0.19 }
+        ]
+      }
+    }
+  ]
+}
